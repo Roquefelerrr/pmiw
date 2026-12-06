@@ -1,6 +1,5 @@
 
-//Marcial Mouriño
-// https://youtu.be/9hve7oock60
+// video de youtube https://youtu.be/wUvHVJF-FII
 // comision 5
 let estado = 0;
 let imagenes = [];
